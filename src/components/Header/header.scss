@@ -1,0 +1,34 @@
+.header {
+  background-color: #000; // Nền đen
+  color: #fff; // Chữ trắng
+  padding: 1rem; // Khoảng cách bên trong
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+  }
+
+  .nav-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+
+  .nav-item {
+    margin-left: 20px;
+  }
+
+  .nav-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #ffffff;
+  }
+
+  .nav-link:hover {
+    color: #00d4f0;
+  }
+}

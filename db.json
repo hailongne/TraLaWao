@@ -1,0 +1,223 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Trà Oolong Tầm Xuân",
+      "description": "🌻🌻 TRÀ OOLONG TẦM XUÂN - HỨNG KHỞI SỚM MAI 🌻🌻",
+      "price": 138000,
+      "discountPercentage": 12.96,
+      "rating": 4.69,
+      "stock": 94,
+      "brand": "Fresh Morning Oolong Tea",
+      "category": "tea",
+      "intro": "Trà Oolong Tầm Xuân WAO (Fresh Morning Oolong Tea) là sự kết hợp giữa trà oolong hảo hạng và hoa hồng, tựa những âm thanh buổi sớm mai, ngát thơm hương hoa hồng cùng vị thanh mát, hậu ngọt của trà oolong khiến cho tách trà càng thêm tinh tế, hứng khởi để một ngày mới bắt đầu. Trà Oolong Tầm Xuân mang lại công dụng tuyệt vời dành cho sức khoẻ, tốt cho sắc đẹp và làn da. Trà WAO không sử dụng hóa chất và đi từ nông trường trực tiếp đến tay người tiêu dùng. Với nguồn cảm hứng bất tận từ các loại hoa, món quà từ thiên nhiên, và mong muốn mang Trà Việt chất lượng cao đến với Cộng đồng, WAO sáng tạo dòng trà Soulful WAO Tea giúp bạn có thêm sự lựa chọn hoàn hảo, tăng hương vị để cân bằng cuộc sống mỗi ngày.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/fresh-1_6de90b60906643c48a5f1e1825b56e74_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/1/1.jpg",
+        "https://cdn.dummyjson.com/product-images/1/2.jpg",
+        "https://cdn.dummyjson.com/product-images/1/3.jpg",
+        "https://cdn.dummyjson.com/product-images/1/4.jpg",
+        "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Trà Oolong Quế Mộc",
+      "description": "🌻🌻 TRÀ OOLONG QUẾ MỘC - TÁI TẠO NĂNG LƯỢNG 🌻🌻",
+      "price": 138000,
+      "discountPercentage": 17.94,
+      "rating": 4.44,
+      "stock": 34,
+      "brand": "Sunny Afternoon Oolong Tea",
+      "category": "tea",
+      "intro": "Trà Oolong Quế Mộc WAO (Sunny Afternoon Oolong Tea) là sự kết hợp giữa trà oolong hảo hạng, quế, và hoa mộc tê. Sắc trà hương mộc với hương thơm vô cùng bình dị, gần gũi nhưng cá tính, thúc đẩy sự tái tạo năng lượng tích cực, sự sáng tạo cho hoạt động mỗi ngày. Vị trà thanh khiết và ngọt hậu, cùng chút nồng nàn của quế khiến tầng hương kéo dài khi thưởng thức. Trà Oolong Quế Mộc mang lại công dụng tuyệt vời dành cho sức khoẻ, giữ ấm cơ thể. 💪💪Trà WAO không sử dụng hóa chất và đi từ nông trường trực tiếp đến tay người tiêu dùng.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/sunny-1-min_f4442cd392e54471a27919050e10630a_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/2/1.jpg",
+        "https://cdn.dummyjson.com/product-images/2/2.jpg",
+        "https://cdn.dummyjson.com/product-images/2/3.jpg",
+        "https://cdn.dummyjson.com/product-images/2/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Hồng Trà Lạc Thần",
+      "description": "🌻🌻 HỒNG TRÀ LẠC THẦN - TRỌN GIẤC MƠ ĐÊM🌻🌻",
+      "price": 138000,
+      "discountPercentage": 15.46,
+      "rating": 4.09,
+      "stock": 36,
+      "brand": "Dream-Dream Black Tea",
+      "category": "tea",
+      "intro": "Hồng Trà Lạc Thần WAO (Dream-Dream Black Tea) là sự kết hợp giữa hồng trà đặc biệt và các loại hoa, trái cây nhiệt đới. Vị tựa một ngọn gió tươi mới mang theo rất nhiều cung bậc cảm xúc, một trang sách yêu thích, một tách trà hoà quyện vị the mát của bạc hà, vị chua nhẹ của hoa bụt giấm, vị ngọt nhẹ nhàng của cỏ ngọt. Thoảng hương thơm từ hồng trà cùng các loại hoa thật sự thư giãn, thoải mái sau một ngày vốn dĩ nhiều áp lực và vội vã. Hồng Trà Lạc Thần mang lại công dụng tuyệt vời dành cho sức khoẻ, đặc biệt về cải thiện stress và giúp ngủ ngon.💪💪Trà WAO không sử dụng hóa chất và đi từ nông trường trực tiếp đến tay người tiêu dùng.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/dream-1-min_2ff165919c1f4defadb2cf7f165d38b5_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/3/1.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Trà Hoa Atiso Đỏ",
+      "description": "🌺🌺 TRÀ HOA ATISO ĐỎ CAO CẤP THƠM NỒNG NÀN 🌺🌺",
+      "price": 138000,
+      "discountPercentage": 17.91,
+      "rating": 4.3,
+      "stock": 123,
+      "brand": "Hibiscus WAO",
+      "category": "tea",
+      "intro": "Trà Hoa Atiso Đỏ WAO (WAO Hibiscus) là trà hoa nhiệt đới được yêu thích bởi vị chua nhẹ đặc trưng, hương thơm hoa cỏ nồng nàn, và không có caffeine gây mất ngủ. Trà Hoa Atiso Đỏ WAO là 100% hoa atiso đỏ tự nhiên sấy khô, gồm 70% đài hoa nguyên cánh và 30% cánh đài hoa. 💪💪Trà WAO không sử dụng hóa chất và đi từ nông trường trực tiếp đến tay người tiêu dùng.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/full-front__1__5dfa37c59a96486d87f0d49bcd5a05c6_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/4/1.jpg",
+        "https://cdn.dummyjson.com/product-images/4/2.jpg",
+        "https://cdn.dummyjson.com/product-images/4/3.jpg",
+        "https://cdn.dummyjson.com/product-images/4/4.jpg",
+        "https://cdn.dummyjson.com/product-images/4/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Bột Kem Béo WAO (1kg)",
+      "description": "🧋🥛BỘT KEM BÉO WAO - VỊ TRÀ ĐẬM ĐÀ 🥛🧋",
+      "price": 138000,
+      "discountPercentage": 10.58,
+      "rating": 4.09,
+      "stock": 32,
+      "brand": "WAO FAT CREAM POWDER",
+      "category": "tea",
+      "intro": "Bột Kem Béo WAO - Một phiên bản hoàn toàn mới có nguồn gốc từ dầu thực vật, không chứa các thành phần từ sữa. Bột Kem Béo WAO giúp việc pha trà sữa trở nên nhanh chóng, thuận tiện hơn, cho ra đời những ly trà sữa thơm béo chuẩn vị, giữ vị trà một cách tròn vẹn nhất.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/bot-kem-beo_dfe300bbaf154200b2d82e5697c5851e_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/5/1.jpg",
+        "https://cdn.dummyjson.com/product-images/5/2.jpg",
+        "https://cdn.dummyjson.com/product-images/5/3.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Bột Kem Béo WAO (25kg)",
+      "description": "🥛💰 BỘT KEM BÉO WAO, GIỮ TRÒN VỊ TRÀ SIZE SIÊU TO, DÙNG ĐÃ HƠN, TIẾT KIỆM HƠN 💰🥛",
+      "price": 1890000,
+      "discountPercentage": 11.02,
+      "rating": 4.57,
+      "stock": 83,
+      "brand": "WAO FAT CREAM POWDER",
+      "category": "tea",
+      "intro": "Bột Kem Béo WAO béo ngậy thơm ngon. Không chỉ mang đến một diện mạo mới bắt mắt và ‘phì nhiêu’ hơn mà Bột Kem Béo WAO 25kg còn xứng đáng trở thành 'siêu phẩm' tối ưu chi phí hơn cả mong đợi trong ứng dụng pha chế.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/full-2_2942fd669ee14827adf911a58ec26d89_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/6/1.png",
+        "https://cdn.dummyjson.com/product-images/6/2.jpg",
+        "https://cdn.dummyjson.com/product-images/6/3.png",
+        "https://cdn.dummyjson.com/product-images/6/4.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Bột Sữa Chua Hàn Quốc (1kg)",
+      "description": "🇰🇷🍧 BỘT SỮA CHUA HÀN QUỐC THƠM NGON, DỄ DÙNG 🍧🇰🇷",
+      "price": 305000,
+      "discountPercentage": 4.15,
+      "rating": 4.25,
+      "stock": 50,
+      "brand": "POMONA YOGUR FRESH",
+      "category": "tea",
+      "intro": "Bột để làm sữa chua dễ dàng, nhanh chóng, chỉ cần cho thêm sữa tươi để có ly sữa chua ngay lập tức. Hương vị sữa chua tự nhiên, thơm thanh nhẹ, vị ngon cao cấp chuẩn vị sữa chua truyền thống. 💪💪 Sản phẩm bột sữa chua Pomona được sản xuất hoàn toàn bởi công nghệ Hàn Quốc, thuộc thương hiệu nguyên liệu đồ uống Pomona hàng đầu xứ Hàn và rất được ưa chuộng sử dụng tại nhiều quốc gia châu Á, trong đó có Việt Nam.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/bot-sua-chua_0ae7790087104e9caadd3cea6800855e_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/7/1.jpg",
+        "https://cdn.dummyjson.com/product-images/7/2.jpg",
+        "https://cdn.dummyjson.com/product-images/7/3.jpg",
+        "https://cdn.dummyjson.com/product-images/7/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Bột Sữa WAO (1kg)",
+      "description": "🥛🥛 HƯƠNG VỊ SỮA NGỌT THANH, ĐẬM ĐÀ TRUYỀN THỐNG 🥛🥛",
+      "price": 103000,
+      "discountPercentage": 10.23,
+      "rating": 4.43,
+      "stock": 68,
+      "brand": "Milk Powder WAO",
+      "category": "tea",
+      "intro": "Bột Sữa WAO là nguyên liệu không thể thiếu cho ly trà sữa truyền thống thơm ngon, béo mịn. Độ béo tự nhiên, thanh nhẹ của sữa động vật, vị ngọt umami đầy đặn. Kết hợp Bột Sữa WAO với nước cốt Trà Đen Nguyên Lá WAO và sữa đặc để làm ra ly trà sữa đậm trà, béo tự nhiên, ngọt truyền thống. 🍰🥤🍨 Bột Sữa WAO cũng có thể sử dụng làm kem, thức uống đá xay và làm bánh.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/bot-sua-wao_9426809009bb48a48b66b4df0003632b_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/8/1.jpg",
+        "https://cdn.dummyjson.com/product-images/8/2.jpg",
+        "https://cdn.dummyjson.com/product-images/8/3.jpg",
+        "https://cdn.dummyjson.com/product-images/8/4.jpg",
+        "https://cdn.dummyjson.com/product-images/8/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Mứt Thái Lan ShaveIcePlus",
+      "description": "🍉🍓 MỨT TRÁI CÂY HƯƠNG VỊ TỰ NHIÊN 🍓🍉      ",
+      "price": 162000,
+      "discountPercentage": 10.23,
+      "rating": 4.43,
+      "stock": 68,
+      "brand": "Milk Powder WAO",
+      "category": "tea",
+      "intro": "Mứt trái cây ShaveIcePlus No.1 là dòng sản phẩm cao cấp của hãng sản xuất nguyên liệu pha chế ShaveIcePlus No.1 có trụ sở tại 🇹🇭🇹🇭 Thái Lan, xứ sở được mệnh danh là thiên đường trái cây đặc sản, thơm ngon và hấp dẫn. Mứt trái cây ShaveIcePlus No.1 được WAO nhập khẩu độc quyền về Việt Nam, có hơn 40% thành phần từ trái cây tươi ngon, trải qua quá trình chế biến nghiêm ngặt để luôn giữ được hương vị tươi mới và tự nhiên nhất.",
+      "thumbnail": "https://product.hstatic.net/200000516795/product/1-product-dao_2d04920b1c744b09a7e3e468a9a7cbd4_master.jpg",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/8/1.jpg",
+        "https://cdn.dummyjson.com/product-images/8/2.jpg",
+        "https://cdn.dummyjson.com/product-images/8/3.jpg",
+        "https://cdn.dummyjson.com/product-images/8/4.jpg",
+        "https://cdn.dummyjson.com/product-images/8/thumbnail.jpg"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "nguoidung@gmail.com",
+      "password": "$2a$10$GC8GE.KZTq/11ZXeIWoqzO0gyopCYrSvmuA2YFsrjRcT8Hct4m5Iy",
+      "id": 1
+    },
+    {
+      "email": "nam@gmail.com",
+      "password": "$2a$10$EskWTFKp84EheoV92NQoVuHQRi2k4hOTnf3s2aeKHyFVIfARo2Eqa",
+      "id": 2
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "$2a$10$zZ2lynIrKckqJN2TjMTuO.kpCTV97wb.furdX6QOVeMGPbBuWm1Qa",
+      "id": 3,
+      "role": "admin"
+    }
+  ],
+  "cart": [
+    {
+      "userID": 4,
+      "products": [
+        {
+          "id": 2,
+          "title": "Eyeshadow uopdate",
+          "price": 1000,
+          "quantity": 10
+        },
+        {
+          "id": 3,
+          "title": "tu lanh",
+          "price": 2000,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "userID": 2,
+      "products": [
+        {
+          "id": 3,
+          "title": "tivi",
+          "price": 2000,
+          "quantity": 3
+        }
+      ]
+    }
+  ]
+}
